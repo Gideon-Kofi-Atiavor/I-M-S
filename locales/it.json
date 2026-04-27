@@ -1,0 +1,14 @@
+{
+    "bookNameRequired": "Il nome del libro è obbligatorio",
+    "bookNameLength": "Il nome del libro deve essere compreso tra 3 e 100 caratteri",
+    "priceRequired": "Il prezzo è obbligatorio",
+    "priceRange": "Il prezzo deve essere compreso tra 1 e 10000",
+    "countInStockRequired": "La quantità in magazzino è obbligatoria",
+    "countInStockRange": "La quantità in magazzino deve essere compresa tra 1 e 255",
+    "imageRequired": "L'URL dell'immagine è obbligatorio",
+    "imageInvalid": "Si prega di inserire un URL immagine valido",
+    "invalidId": "ID libro non valido",
+    "bookNotFound": "Libro non trovato",
+    "bookDeleted": "Libro eliminato con successo",
+    "bookUpdated": "Libro aggiornato con successo"
+}

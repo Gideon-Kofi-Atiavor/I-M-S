@@ -1,0 +1,14 @@
+{
+    "bookNameRequired": "Xɔse ŋkɔ le dlɔ̃",
+    "bookNameLength": "Xɔse ŋkɔ le be éle ɣa 3 kple 100 ŋkɔŋlɔ dome",
+    "priceRequired": "Ahe le dlɔ̃",
+    "priceRange": "Ahe le be éle 1 kple 10000 dome",
+    "countInStockRequired": "Xɔse kɔunta le dlɔ̃",
+    "countInStockRange": "Xɔse kɔunta le be éle 1 kple 255 dome",
+    "imageRequired": "Xɔse fotoŋkɔ le dlɔ̃",
+    "imageInvalid": "Meɖe kuku hiã fotoŋkɔ si le teƒe",
+    "invalidId": "Xɔse ID mele teƒe o",
+    "bookNotFound": "Xɔse meɖoa o",
+    "bookDeleted": "Wotsɔ xɔse vɔ nyuie",
+    "bookUpdated": "Wokuɖe xɔse ƒe nyatakaka vɔ nyuie"
+}

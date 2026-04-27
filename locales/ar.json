@@ -1,0 +1,14 @@
+{
+    "bookNameRequired": "اسم الكتاب مطلوب",
+    "bookNameLength": "يجب أن يكون اسم الكتاب بين 3 و 100 حرف",
+    "priceRequired": "السعر مطلوب",
+    "priceRange": "يجب أن يكون السعر بين 1 و 10000",
+    "countInStockRequired": "كمية المخزون مطلوبة",
+    "countInStockRange": "يجب أن تكون كمية المخزون بين 1 و 255",
+    "imageRequired": "رابط الصورة مطلوب",
+    "imageInvalid": "يرجى إدخال رابط صورة صحيح",
+    "invalidId": "معرف الكتاب غير صالح",
+    "bookNotFound": "الكتاب غير موجود",
+    "bookDeleted": "تم حذف الكتاب بنجاح",
+    "bookUpdated": "تم تحديث الكتاب بنجاح"
+}

@@ -1,0 +1,14 @@
+{
+    "bookNameRequired": "Book name is required",
+    "bookNameLength": "Book name must be between 3 and 100 characters",
+    "priceRequired": "Price is required",
+    "priceRange": "Price must be between 1 and 10000",
+    "countInStockRequired": "Count in stock is required",
+    "countInStockRange": "Count in stock must be between 1 and 255",
+    "imageRequired": "Image URL is required",
+    "imageInvalid": "Please enter a valid image URL",
+    "invalidId": "Invalid book ID",
+    "bookNotFound": "Book not found",
+    "bookDeleted": "Book deleted successfully",
+    "bookUpdated": "Book updated successfully"
+}
