@@ -3,6 +3,7 @@ const i18next = require('i18next');
 const i18nextMiddleware = require('i18next-http-middleware');
 const Backend = require('i18next-fs-backend');
 const mongoose = require('mongoose');
+const cors = require('cors');
 const app = express();
 const port = 3000;
 require("dotenv").config();
@@ -18,7 +19,8 @@ i18next.use(Backend)
         },
     });
 
-app.use(i18nextMiddleware.handle(i18next));       
+app.use(i18nextMiddleware.handle(i18next)); 
+app.use(cors());      
 app.use(express.json());
 app.use('/api/books', bookRouter);
 
