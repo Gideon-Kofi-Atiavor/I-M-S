@@ -20,7 +20,13 @@ i18next.use(Backend)
     });
 
 app.use(i18nextMiddleware.handle(i18next)); 
-app.use(cors());      
+app.use(cors({
+    origin: [
+    'http://localhost:5173',
+    "https://bookvault-frontend-1.onrender.com" 
+    ],
+    credentials: true,
+}));   
 app.use(express.json());
 app.use('/api/books', bookRouter);
 
@@ -36,6 +42,6 @@ mongoose.connect(connectionString)
         });
     })                        
     .catch((error) => {         
-        console.error('Error connecting to MongoDB:', error);
+        consoe.error('Error connecting to MongoDB:', error);
     });
 
